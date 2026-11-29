@@ -31,7 +31,7 @@ Algoritma RRT membangun sebuah pohon pencarian di ruang bebas (*free space*) mel
 | Nama File | Deskripsi | Lingkungan Eksekusi |
 | :--- | :--- | :--- |
 | `rrt_path_planning.py` | Simulasi visual 2D ($100 \times 100$) yang membandingkan pohon RRT standar, *Path Query*, dan RRT* beserta grafik node diterima/ditolak. | Python 3 + `matplotlib` |
-| `turtlebot3_rrt_simple.py` | Node ROS 2 ringan (*single-node*) yang menghubungkan sensor LiDAR (`/scan`), odometri (`/odom`), dan `/goal_pose` RViz2 untuk menggerakkan TurtleBot3 Burger. | Ubuntu 24.04 + ROS 2 Jazzy + Gazebo |
+| `turtlebot3_rrt.py` | Node ROS 2 ringan (*single-node*) yang menghubungkan sensor LiDAR (`/scan`), odometri (`/odom`), dan `/goal_pose` RViz2 untuk menggerakkan TurtleBot3 Burger. | Ubuntu 24.04 + ROS 2 Jazzy + Gazebo |
 | `turtlebot3_rrt_nav_2.py` | Versi modular lengkap dengan *Occupancy Grid Costmap 2D*, *Inflation Radius*, *Dynamic Window Approach (DWA)*, dan pencatatan metrik evaluasi otomatis. | Ubuntu 24.04 + ROS 2 Jazzy + Gazebo |
 
 ---
@@ -45,7 +45,7 @@ Algoritma RRT membangun sebuah pohon pencarian di ruang bebas (*free space*) mel
   pip install matplotlib
   ```
 
-### B. Untuk Simulasi Robot di ROS 2 (`turtlebot3_rrt_simple.py`)
+### B. Untuk Simulasi Robot di ROS 2 (`turtlebot3_rrt.py`)
 * **OS:** Ubuntu 24.04 LTS
 * **Middleware:** ROS 2 Jazzy Jalisco
 * **Paket Simulasi:** `turtlebot3`, `turtlebot3_simulations` (Gazebo), dan `rviz2`
