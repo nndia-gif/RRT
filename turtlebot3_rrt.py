@@ -44,6 +44,7 @@ class TurtleBot3RRT(Node):
         self.path_pub = self.create_publisher(Path, '/planned_path', 10)
 
         self.create_timer(0.1, self.control_loop)
+        self.send_vel(0.0, 0.0) 
         self.get_logger().info('RRT Navigator siap. Pilih target lewat "2D Goal Pose" di RViz2.')
 
     def odom_cb(self, msg):
@@ -68,6 +69,7 @@ class TurtleBot3RRT(Node):
 
     def goal_cb(self, msg):
         self.goal = (msg.pose.position.x, msg.pose.position.y)
+        self.send_vel(0.0, 0.0)
         self.get_logger().info(f'Goal diterima: ({self.goal[0]:.2f}, {self.goal[1]:.2f})')
         self.plan_rrt()
 
