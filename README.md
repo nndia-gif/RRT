@@ -69,6 +69,11 @@ Hasil evaluasi (jumlah iterasi, node diterima/ditolak, panjang jalur, dan waktu 
 
 ### Mode 2: Simulasi Autonomous Navigation pada TurtleBot3 (ROS 2 Jazzy)
 
+#### Langkah 0 — Bersihkan seluruh sisa proses Gazebo dan RViz2 yang masih menyangkut (Terminal 1)
+```bash
+pkill -9 -f "gz|ruby|rviz2|parameter_bridge|robot_state_publisher"
+```
+
 #### Langkah 1 — Jalankan Dunia Simulasi Gazebo (Terminal 1)
 ```bash
 source /opt/ros/jazzy/setup.bash
